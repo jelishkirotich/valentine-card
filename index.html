@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>For My Sister Shazzy 💫</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <!-- Falling flowers canvas -->
+    <canvas id="flowerCanvas"></canvas>
+    
+    <!-- The Valentine Card -->
+    <div class="card" id="valentineCard">
+        
+        <!-- Card Front (Closed) -->
+        <div class="card-front" id="cardFront">
+            <div class="card-image">
+                <!-- Your sister's image on top -->
+                <img src="shazzy.png" alt="Shazzy" class="sister-img" id="sisterImage">
+            </div>
+            
+            <!-- Open Button (left side) -->
+            <button class="open-btn" id="openBtn">📩 OPEN</button>
+            
+            <p class="front-text">for my sister</p>
+        </div>
+        
+        <!-- Card Inside (Opened) - hidden initially -->
+        <div class="card-inside hidden" id="cardInside">
+            
+            <div class="inside-bg" style="background-image: url('back.png');"></div>
+            
+            <!-- Content -->
+            <div class="inside-content">
+                <h2 class="valentine-question">
+                    Since nobody rich, tall, dark and handsome has applied yet…<br>
+                    I've decided to volunteer myself😭😂<br>
+                    <br>
+                    <span class="big-question">So… will you be my Valentine?</span>
+                    <span class="emoji">😭😂</span>
+                </h2>
+                
+                <!-- Flowers decoration -->
+                <div class="flowers-container">
+                    <img src="flooowers.jpg" alt="flowers" class="flower-gif">
+                    <img src="moneey.jpg" alt="blooming flowers" class="flower-gif">
+                    <img src="vaaal.gif" alt="rose" class="flower-gif">
+                </div>
+                
+                <!-- Yes/No Buttons -->
+                <div class="btn-group">
+                    <button class="btn btn-yes" id="yesBtn">yeees</button>
+                    <button class="btn btn-no" id="noBtn">nooo 😭</button>
+                </div>
+                
+                <!-- Celebration message (hidden until YES) -->
+                <div id="celebrationMsg" class="celebration-msg hidden">
+                    <p class="yay-text">YASSS SHAZZY! You said YES! 🎉🥳😂</p>
+                    <p class="sister-text">😘💋💕</p>
+                    <div class="more-flowers">
+                        <img src="another.jpeg" alt="hearts" class="heart-gif">
+                        <img src="anotherone.jpeg" alt="love" class="heart-gif">
+                    </div>
+                </div>
+                
+                <!-- Return button -->
+                <button class="return-btn hidden" id="returnBtn">⟲ start over</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
